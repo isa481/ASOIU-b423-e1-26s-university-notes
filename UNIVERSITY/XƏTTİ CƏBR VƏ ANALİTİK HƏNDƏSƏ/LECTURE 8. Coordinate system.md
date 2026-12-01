@@ -8,7 +8,7 @@ These two axes are intersected at the ==🔵**origin**==
 This coordinate system is called **==🔵Cartersian coordinate system==** named after French mathematician Rene De-Cartes
 
 These two axes break the plane into four regions,that is called quadrants
-![[LECTURE 8---_ Coordinate system 2026-11-13 19.22.34.excalidraw]]]
+![[LECTURE 8. Coordinate system 2026-11-13 19.22.34.excalidraw]]]
 ## Paragraph 9.2 Some simple concerning Cartesian Coordinates
 
 1. **Distance between two points**
@@ -25,7 +25,7 @@ In the case when $\lambda=1$ we find  midpoint of the line segment :
 $$
 x=\frac{x_{1}+ x_{2}}{2} \quad \quad \quad y=\frac{y_{1}+ y_{2}}{2}
 $$
-![[LECTURE 8---_ Coordinate system 2026-11-13 19.49.16.excalidraw]]
+![[LECTURE 8. Coordinate system 2026-11-13 19.49.16.excalidraw]]
 3. **The area of triangle is fond with verticles:**
 $$
 A(x_{1};y_{1})\quad\quad B(x_{2}y_{2})\quad\quad C(x_{3};y_{3})\\\\
@@ -51,7 +51,7 @@ $$
 ## Paragraph 9.3 Polar Coordinates
 The another two dimensional coordinate system is Polar coordinate system.
 in polar Coordinate system this coordinates are defined by distance from the origin                 $\rho$(radius) and angle between the this radius and x-axis 
-![[LECTURE 8---_ Coordinate system 2026-11-14 16.22.44.excalidraw]]
+![[LECTURE 8. Coordinate system 2026-11-14 16.22.44.excalidraw]]
 **Conversion Formulas**
 1. From Cartesian coordinant to Polar coordinant :
 $(x;y)--->(\rho;\phi)$ 

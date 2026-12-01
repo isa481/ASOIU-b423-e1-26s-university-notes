@@ -3,17 +3,17 @@
 
 ## Paragraph 9.1 Vectors
 The directed line segment drawn from the point P (**called its initial point**) to the point Q(**called terminal point**) where P and Q are distinct points. Vectors are denoted by $\overrightarrow{PQ}$ or $\overrightarrow{\delta}$ .
-![[Lecture 10 ---> Vectors 2026-11-22 16.03.41.excalidraw]]
+![[Lecture 10. Vectors 2026-11-22 16.03.41.excalidraw]]
 The magnitude of the vector is a length of this vector.Zero vector just a point and denoted by $\overrightarrow{0}$Magnitude of zero vector is zero.Two vectors are equal if **they have same magnitude and same direcion**.
 
 ## Paragraph 9.2 Vector arithmetic
 The scalar is a quantity and equal to any real number.
 1) For the number $\delta$ and non-zero vector $\overrightarrow{v}$ the scalar multiplication is a vector $\delta\overrightarrow{v}$ , which magnitude is $|\delta|*|\overrightarrow{v}|$ and direction is the same direction with the $\overrightarrow{v}$ ,if $\delta>0$ , opposite direction if $\delta<0$ 
-![[Lecture 10 ---> Vectors 2026-11-22 17.22.42.excalidraw]]
+![[Lecture 10. Vectors 2026-11-22 17.22.42.excalidraw]]
 2) Sum of two non-zero vector $\overrightarrow{v}$ and $\overrightarrow{w}$ is a vector $\overrightarrow{u}=\overrightarrow{v}+\overrightarrow{w}$ and defined as:
-![[Lecture 10 ---> Vectors 2026-11-22 17.33.15.excalidraw]]
+![[Lecture 10. Vectors 2026-11-22 17.33.15.excalidraw]]
 3)Subtraction of two non-zero vectors $\overrightarrow{v}$ and $\overrightarrow{w}$ is a vector $\overrightarrow{u}=\overrightarrow{v}-\overrightarrow{w}$ which defined as:
-![[Lecture 10 ---> Vectors 2026-11-22 17.45.58.excalidraw]]
+![[Lecture 10. Vectors 2026-11-22 17.45.58.excalidraw]]
 ## Paragraph 9.3 Euclidean Space
 1) The magnitude of the vector wuth initial point P($x_{1},y_{1}$) and terminal point Q($x_{2},y_{2}$) can be found by the formula :
 $$

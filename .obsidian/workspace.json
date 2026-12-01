@@ -18,23 +18,8 @@
               "icon": "lucide-file",
               "title": "New tab"
             }
-          },
-          {
-            "id": "d519bab38b6294f0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "UNIVERSITY/UNIVERSITET QEYDLƏRİ (ROADMAP).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "UNIVERSITET QEYDLƏRİ (ROADMAP)"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -385,10 +370,18 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "d519bab38b6294f0",
+  "active": "8a16b8189ea0ccdb",
   "lastOpenFiles": [
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏLECTURE 7---> Quadratic form.md",
+    "Excalidraw/Lecture 10. Vectors 2026-11-22 17.33.15.excalidraw.md",
+    "Excalidraw/Lecture 10. Vectors 2026-11-22 17.45.58.excalidraw.md",
+    "Excalidraw/Lecture 10. Vectors 2026-11-22 17.22.42.excalidraw.md",
+    "Excalidraw/Lecture 10. Vectors 2026-11-22 16.03.41.excalidraw.md",
+    "Excalidraw/LECTURE 8. Coordinate system 2026-11-13 19.49.16.excalidraw.md",
+    "Excalidraw/LECTURE 8. Coordinate system 2026-11-14 16.22.44.excalidraw.md",
+    "Excalidraw/LECTURE 8. Coordinate system 2026-11-13 19.22.34.excalidraw.md",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP.classes and objects.md",
     "UNIVERSITY/UNIVERSITET QEYDLƏRİ (ROADMAP).md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏLECTURE 7---> Quadratic form.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 10. Vectors part 2.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Lecture 9. Vectors.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 8. Coordinate system.md",
@@ -399,20 +392,12 @@
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 3. Inverse of matrixes.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 2. DETERMINANTS.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 1. MATRIX.md",
-    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP->classes and objects.md",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11. Reading and writing files.md",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 9 .Strings and text processing.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 7. SOLIDS.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 4. STRAIGHT LINE.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 3. METHODS OF PROJECTION.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 2. Geometric constructors.md",
-    "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 1. The rules of making drawings.md",
-    "QUICK NOTES/2026-11-25.md",
-    "QUICK NOTES/2026-11-14.md",
-    "QUICK NOTES/2026-11-12.md",
-    "QUICK NOTES/2026-10-22.md",
-    "QUICK NOTES/2026-10-12.md",
-    "QUICK NOTES/Quick notes.md",
     "Pictures/Pasted image 20261201002231.png",
     "Pictures/Pasted image 20261127181435.png",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11---> Reading and writing files.md~",
