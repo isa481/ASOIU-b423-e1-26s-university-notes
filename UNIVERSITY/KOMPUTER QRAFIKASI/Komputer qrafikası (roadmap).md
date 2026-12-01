@@ -1,7 +1,7 @@
 # [[UNIVERSITET QEYDLƏRİ (ROADMAP)|BACK]] 
 #roadmaps
-## [[LECTURE 1 ------_ The rules of making drawings]]
-## [[LECTURE 2---_ Geometric constructors]]
-## [[LECTURE 3 -----_ METHODS OF PROJECTION]]
-## [[LECTURE 4  ---_ STRAIGHT LINE]]
-## [[LECTURE 7 --->SOLIDS]]
+## [[LECTURE 1. The rules of making drawings]]
+## [[LECTURE 2. Geometric constructors]]
+## [[LECTURE 3. METHODS OF PROJECTION]]
+## [[LECTURE 4. STRAIGHT LINE]]
+## [[LECTURE 7. SOLIDS]]
