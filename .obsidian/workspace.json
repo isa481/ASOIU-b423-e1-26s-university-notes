@@ -1,0 +1,424 @@
+{
+  "main": {
+    "id": "8f258e760648bcd4",
+    "type": "split",
+    "children": [
+      {
+        "id": "c64c9a54c25f456b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8a16b8189ea0ccdb",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "empty",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bcaa854b00cd8113",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e85aebfaeae41d4",
+        "type": "tabs",
+        "dimension": 71.08433734939759,
+        "children": [
+          {
+            "id": "ef255c807e4517a4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "dae983fc9f2a33ea",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "8767d71d131e5e47",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "c222226166e3b9a2",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "com.maxymillion.zen",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-ghost",
+              "title": "com.maxymillion.zen"
+            }
+          },
+          {
+            "id": "aefbdb89c8132db5",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "com.maxymillion.zen",
+              "state": {},
+              "pinned": true,
+              "icon": "eye",
+              "title": "Zen"
+            }
+          }
+        ]
+      },
+      {
+        "id": "c6d88d8ad2f8590f",
+        "type": "tabs",
+        "dimension": 28.915662650602407,
+        "children": [
+          {
+            "id": "e6b26b2ae356b0c7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 297.5339241027832
+  },
+  "right": {
+    "id": "0ed7b53aec261297",
+    "type": "split",
+    "children": [
+      {
+        "id": "6deed68516b2e342",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99ce8d343dff76fe",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#programiing",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dbea70ea91b3ae9b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2026-10-12.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "671846d3b8786834",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 2---> Geometric constructors.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f7eea393fdfcc85f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "908693e4d203da93",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4a76ddcb3a67fc0a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "df7c3959088584ce",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ALL TASKS/TASK 2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "TASK 2026"
+            }
+          },
+          {
+            "id": "b00649d5374570ab",
+            "type": "leaf",
+            "state": {
+              "type": "translator-view",
+              "state": {
+                "language_from": "auto",
+                "language_to": "en",
+                "translation_service": "lingva_translate",
+                "auto_translate": false,
+                "apply_glossary": false,
+                "view_mode": 0,
+                "filter_mode": 0,
+                "show_attribution": false,
+                "top_buttons": [
+                  "change-service",
+                  "automatic-translation",
+                  "change-layout",
+                  "apply-filter",
+                  "open-settings"
+                ],
+                "left_buttons": [
+                  "paste",
+                  "clear"
+                ],
+                "right_buttons": [
+                  "copy"
+                ]
+              },
+              "icon": "lucide-ghost",
+              "title": "translator-view"
+            }
+          },
+          {
+            "id": "b5937e4c28d7e7ee",
+            "type": "leaf",
+            "state": {
+              "type": "translator-view",
+              "state": {
+                "language_from": "auto",
+                "language_to": "en",
+                "translation_service": "lingva_translate",
+                "auto_translate": false,
+                "apply_glossary": false,
+                "view_mode": 0,
+                "filter_mode": 0,
+                "show_attribution": false,
+                "top_buttons": [
+                  "change-service",
+                  "automatic-translation",
+                  "change-layout",
+                  "apply-filter",
+                  "open-settings"
+                ],
+                "left_buttons": [
+                  "paste",
+                  "clear"
+                ],
+                "right_buttons": [
+                  "copy"
+                ]
+              },
+              "icon": "lucide-ghost",
+              "title": "translator-view"
+            }
+          },
+          {
+            "id": "4e73c2bae2fabfe1",
+            "type": "leaf",
+            "state": {
+              "type": "translator-view",
+              "state": {
+                "language_from": "auto",
+                "language_to": "en",
+                "translation_service": "lingva_translate",
+                "auto_translate": false,
+                "apply_glossary": false,
+                "view_mode": 0,
+                "filter_mode": 0,
+                "show_attribution": false,
+                "top_buttons": [
+                  "change-service",
+                  "automatic-translation",
+                  "change-layout",
+                  "apply-filter",
+                  "open-settings"
+                ],
+                "left_buttons": [
+                  "paste",
+                  "clear"
+                ],
+                "right_buttons": [
+                  "copy"
+                ]
+              },
+              "icon": "lucide-ghost",
+              "title": "translator-view"
+            }
+          }
+        ]
+      },
+      {
+        "id": "d32973e7ccac9620",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "067cb5e4689d4b09",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 271.02081298828125,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "translate:Open translation view": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "e6b26b2ae356b0c7",
+  "lastOpenFiles": [
+    "QUICK NOTES/2026-11-25.md",
+    "QUICK NOTES/2026-11-14.md",
+    "QUICK NOTES/2026-11-12.md",
+    "QUICK NOTES/2026-10-22.md",
+    "QUICK NOTES/2026-10-12.md",
+    "QUICK NOTES/Quick notes.md",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 --> Introduction to OOP->classes and objects.md",
+    "MAİN.md",
+    "Pictures/Pasted image 20261201002231.png",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/Proqramlaşdırmanın əsaslərı (roadmap).md",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11---> Reading and writing files.md",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 9--->Strings and text processing.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 10---> Vectors part 2.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Lecture 9 ---> Vectors.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 8---> Coordinate system.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 7---> Quadratic form.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 6---> Linear space.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 5---> System of linear equations.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 4--->  Rank of Matrix.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 3---> Inverse of matrixes.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 2---> DETERMINANTS.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 2---> DETERMİNANTS.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 1---> MATRIX.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Xətti cəbr və Analitik həndəsə (roadmap).md",
+    "Pictures/Pasted image 20261127181435.png",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11---> Reading and writing files.md~",
+    "QUICK NOTES/2026-11-27.md",
+    "UNIVERSITY/UNIVERSITET QEYDLƏRİ (ROADMAP).md",
+    "Paragraph 9.6 Cross product(vector product).md~",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏLECTURE 7---> Quadratic form.md",
+    "Pasted image 20261120183449.png",
+    "Pictures/Pasted image 20261118111750.png",
+    "Pictures/Pasted image 20261118111006.png",
+    "Pictures/Pasted image 20261117193844.png",
+    "Pictures/Pasted image 20261117193519.png",
+    "Pictures/Pasted image 20261117192912.png",
+    "Pictures/Pasted image 20261117192908.png",
+    "Pictures/Pasted image 20261117191536.png",
+    "Excalidraw",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/FoP_Revision_Weeks_1-4.pdf",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Elementary Linear Algebra by Ron (Ron Larson) Larson, David C. Falvo (z-lib.org).pdf",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Thomas_Calculus.pdf",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/MULTIKULTIRALIZM/Introduction_to_Multiculturalism_Lecture1.pptx",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI",
+    "Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/Obsidian(mobile)/UNIVERSITY/MULTIKULTIRALIZM",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

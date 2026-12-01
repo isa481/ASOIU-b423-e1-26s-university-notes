@@ -1,0 +1,51 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#comp_eng  ",
+      "color": {
+        "a": 1,
+        "rgb": 16720932
+      }
+    },
+    {
+      "query": "tag:#comp_graphics  ",
+      "color": {
+        "a": 1,
+        "rgb": 9042432
+      }
+    },
+    {
+      "query": "tag:#linear_algebra tag:",
+      "color": {
+        "a": 1,
+        "rgb": 2016
+      }
+    },
+    {
+      "query": "tag:#tasks  ",
+      "color": {
+        "a": 1,
+        "rgb": 11863245
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 2.55323029592734,
+  "lineSizeMultiplier": 2.19502636976267,
+  "collapse-forces": false,
+  "centerStrength": 0.294462349838851,
+  "repelStrength": 20,
+  "linkStrength": 1,
+  "linkDistance": 500,
+  "scale": 0.04774579693221785,
+  "close": true
+}

@@ -1,0 +1,10 @@
+{
+  "cssTheme": "Vanilla AMOLED Color",
+  "baseFontSizeAction": true,
+  "accentColor": "#5900ff",
+  "showRibbon": true,
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "interfaceFontFamily": "JetBrainsMonoNL Nerd Font Mono,JetBrainsMonoNL Nerd Font",
+  "textFontFamily": "JetBrainsMono Nerd Font Mono"
+}
