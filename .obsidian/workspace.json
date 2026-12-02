@@ -8,18 +8,33 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8a16b8189ea0ccdb",
+            "id": "620bdace6bb6cf62",
             "type": "leaf",
             "pinned": true,
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
               "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "cc48c68dc20a655a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP.classes and objects.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "WEEK 12 .Introduction to OOP.classes and objects"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -72,19 +87,7 @@
             }
           },
           {
-            "id": "c222226166e3b9a2",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "com.maxymillion.zen",
-              "state": {},
-              "pinned": true,
-              "icon": "lucide-ghost",
-              "title": "com.maxymillion.zen"
-            }
-          },
-          {
-            "id": "aefbdb89c8132db5",
+            "id": "b2b7bd6496992840",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -116,7 +119,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.5339241027832
+    "width": 297.5339241027832,
+    "collapsed": true
   },
   "right": {
     "id": "0ed7b53aec261297",
@@ -370,8 +374,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "8a16b8189ea0ccdb",
+  "active": "cc48c68dc20a655a",
   "lastOpenFiles": [
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP.classes and objects.md",
+    "MULTIKULTURALIZM FINAL QUESTIONS..md",
     "Excalidraw/Lecture 10. Vectors 2026-11-22 17.33.15.excalidraw.md",
     "Excalidraw/Lecture 10. Vectors 2026-11-22 17.45.58.excalidraw.md",
     "Excalidraw/Lecture 10. Vectors 2026-11-22 17.22.42.excalidraw.md",
@@ -379,7 +385,6 @@
     "Excalidraw/LECTURE 8. Coordinate system 2026-11-13 19.49.16.excalidraw.md",
     "Excalidraw/LECTURE 8. Coordinate system 2026-11-14 16.22.44.excalidraw.md",
     "Excalidraw/LECTURE 8. Coordinate system 2026-11-13 19.22.34.excalidraw.md",
-    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP.classes and objects.md",
     "UNIVERSITY/UNIVERSITET QEYDLƏRİ (ROADMAP).md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏLECTURE 7---> Quadratic form.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 10. Vectors part 2.md",
@@ -397,7 +402,6 @@
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 7. SOLIDS.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 4. STRAIGHT LINE.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 3. METHODS OF PROJECTION.md",
-    "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 2. Geometric constructors.md",
     "Pictures/Pasted image 20261201002231.png",
     "Pictures/Pasted image 20261127181435.png",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11---> Reading and writing files.md~",

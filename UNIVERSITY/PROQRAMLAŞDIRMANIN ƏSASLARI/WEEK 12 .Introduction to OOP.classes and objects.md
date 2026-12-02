@@ -657,7 +657,7 @@ print(a.school, b.school, Student.school)
 >a.school = "ADA" puts a new attribute into a. It hides the class value for a only; b and Student still see "ASOIU".
 
 
-## Objects from a CSV file
+### Objects from a CSV file
 **people.csv**
 Name,Age,Country↵
 Alice,30,USA↵
@@ -686,4 +686,59 @@ oldest = max(people, key=lambda p: p.age)
 print(len(people), "people, oldest:", oldest)
 ```
 
->[!important] One line -->
+>[!important] One line --> one object
+>Weeks 11 and 12 together: each row becomes a Person; max(…, key=…) finds the oldest
+
+### Real data as objects : NBA players
+``` python
+import csv
+
+class Player:
+    def __init__(self, name, team, pts):
+        self.name, self.team, self.pts = name, team, float(pts)
+
+    def __str__(self):
+        return f"{self.name} ({self.team}) {self.pts}"
+
+players = []
+with open("2024-25.csv", encoding="utf-8") as f:
+    reader = csv.reader(f)
+    h = next(reader)
+    for row in reader:
+        name = row[h.index("Player")]
+        team = row[h.index("TEAM")]
+        pts = row[h.index("PTS")]
+        players.append(Player(name, team, pts))
+
+players.sort(key=lambda p: p.pts, reverse=True)
+for p in players[:3]:
+    print(p)
+```
+***Screen***
+Giannis Antetokounmpo (MIL) 30.9
+Nikola Jokić (DEN) 28.9
+Jayson Tatum (BOS) 27.2
+
+
+
+>[!important] Read like the task
+>“Make a player from every row, sort the players by points, show the best three.” The class gives the code the same words.
+
+>[!abstract] `__str__` decides the look
+>print(p) shows name (team) points — defined once, used everywhere.
+
+### Designing a class
+1. Nouns in the task → attributes
+2. Verbs and questions → methods
+3. Rules ("no overdraft") → inside the methods
+4. How it prints, compares, sorts → special methods5
+
+
+| Task           | Attributes               | Methods                  |
+| -------------- | ------------------------ | ------------------------ |
+| a library      | title, author, available | borrow(), give_back()    |
+| a bank account | owner, balance           | deposit(x), withdraw(x)  |
+| a student      | name, grades             | average(), passed()      |
+| a contest team | name, solved, penalty    | `__lt__` for the ranking |
+>[!important] Start small
+>Write __init__ and __str__ first, create one object and print it. Then add one method at a time.
