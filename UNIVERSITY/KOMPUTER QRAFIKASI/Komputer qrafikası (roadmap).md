@@ -4,4 +4,6 @@
 ## [[LECTURE 2. Geometric constructors]]
 ## [[LECTURE 3. METHODS OF PROJECTION]]
 ## [[LECTURE 4. STRAIGHT LINE]]
+
+# [[LECTURE 5. PLANE]]
 ## [[LECTURE 7. SOLIDS]]

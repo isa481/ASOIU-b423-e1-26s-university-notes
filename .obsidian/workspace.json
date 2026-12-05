@@ -25,12 +25,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LECTURE 5. PLANE.md",
+                "file": "UNIVERSITY/KOMPUTER QRAFIKASI/Komputer qrafikası (roadmap).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LECTURE 5. PLANE"
+              "title": "Komputer qrafikası (roadmap)"
             }
           }
         ],
@@ -87,14 +87,14 @@
             }
           },
           {
-            "id": "6fbf1b3bf11e3ab2",
+            "id": "5d22d2176a04d304",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "com.maxymillion.zen",
               "state": {},
               "pinned": true,
-              "icon": "eye-off",
+              "icon": "eye",
               "title": "Zen"
             }
           }
@@ -373,22 +373,21 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "cc48c68dc20a655a",
+  "active": "ef255c807e4517a4",
   "lastOpenFiles": [
-    "Pasted image 20261205223215.png",
-    "Pasted image 20261205222344.png",
-    "Pasted image 20261205212709.png",
-    "Pasted image 20261205210709.png",
-    "Pasted image 20261205204628.png",
-    "Pasted image 20261205200537.png",
-    "Pasted image 20261205200356.png",
-    "Pasted image 20261205194329.png",
-    "Pasted image 20261205193740.png",
-    "Pasted image 20261205193244.png",
-    "Pasted image 20261205192313.png",
+    "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 5. PLANE.md",
+    "Pictures/Pasted image 20261205223215.png",
+    "Pictures/Pasted image 20261205222344.png",
+    "Pictures/Pasted image 20261205212709.png",
+    "Pictures/Pasted image 20261205210709.png",
+    "Pictures/Pasted image 20261205204628.png",
+    "Pictures/Pasted image 20261205200537.png",
+    "Pictures/Pasted image 20261205200356.png",
+    "Pictures/Pasted image 20261205194329.png",
+    "Pictures/Pasted image 20261205193740.png",
+    "Pictures/Pasted image 20261205193244.png",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Xətti cəbr və Analitik həndəsə (roadmap).md",
     "UNIVERSITY/UNIVERSITET QEYDLƏRİ (ROADMAP).md",
-    "LECTURE 5. PLANE.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 7. SOLIDS.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 4. STRAIGHT LINE.md",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP.classes and objects.md",
