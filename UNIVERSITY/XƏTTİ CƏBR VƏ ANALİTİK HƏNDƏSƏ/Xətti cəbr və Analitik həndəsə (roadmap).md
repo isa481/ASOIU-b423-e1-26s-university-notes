@@ -1,7 +1,5 @@
 # [[UNIVERSITET QEYDLƏRİ (ROADMAP)|BACK]] 
 #roadmaps
-# [[Elementary Linear Algebra by Ron (Ron Larson) Larson, David C. Falvo (z-lib.org).pdf]]
-# [[Thomas_Calculus.pdf]]
 # [[LECTURE 1. MATRIX]]
 # [[LECTURE 2. DETERMINANTS]]
 # [[LECTURE 3. Inverse of matrixes]]
