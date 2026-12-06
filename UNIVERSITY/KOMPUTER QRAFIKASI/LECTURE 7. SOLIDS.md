@@ -145,9 +145,28 @@ By intersecting a solid of revolution with the plane, we get the figure the form
 ![[Pasted image 20261118111750.png]]
 On the complex drawing the frontal trace of the plane α is intersected with a cone in points 1" and 6" (Fig. 7. 11, c). **These points are characteristic points.**
 
-To determine additional points we use **a method of cutting planes**.
+To determine additional points we use **a method of cutting planes**.We draw the additional horizontal planes $β_1$, $β_2$ , $β_3$ and $β_4$ (Fig. 7.11, b). The plane $β_1$ intersects cone on circle with radius $R_1$. We show this section on horizontal projection (we draw a circle with radius $R_1$). The frontal trace of the plane $β_1$ is intersected with frontal trace of the plane $\alpha$  at point 2". The horizontal projection of this point is on the constructed circle – point 2'. Similarly we build points 3", 4", 5" and 3', 4', 5'. We connect consistently constructed horizontal projections of points and receive cone section of the plane $\alpha$.  
 
 
+![[Pasted image 20261206182039.png]]
 
+Let’s determine the figure which we get when intersecting of the inclined cylinder with the frontal projecting plane (Fig. 7.12, a). We find characteristic points – points 1", 3" and 6". To determine additional points we draw the element of cylinder and find frontal projections of intersection points of this element of cylinder with frontal trace of the plane – points 2", 4" and 5". We mark respectively horizontal projections of these points and consistently we connect them.
+This figure is the section of cylinder with the plane (Fig. 7.12, b).
 
+## 7.9. Intersection of Two Cylinders
 
+In Figure 7.13 is shown construction of intersecting of projections of two cylinders by using the method of auxiliary planes.
+![[Pasted image 20261206182521.png]]
+	We begin construction with the image of projections of those points positions of which can be defined directly from drawing – projection of points 1, 2, 3 and 4. Auxiliary horizontal planes β1, β2, β3 and β4 are drawn **==🟢for the determining of additional points==**.
+
+These planes **==🟡intersect the vertical cylinder on a circle==**, equal to diameter of this cylinder, and the horizontal cylinder on the rectangles parallel to the horizontal plane of projections.
+	Let’s consider the plane β1 . It intersects the vertical cylinder on a rectangle, element of this cylinder on a profile projection we designate with points 5''' and 6"'. Horizontal projections of these points lie on element of the horizontal cylinder – points 5' and 6'. From these points we draw vertical straight lines and find their frontal projections – points 5" and 6".
+
+Similarly we construct projections of points 7, 8, 9, 10, 11 and 12. Having connected these points, we receive projections of cylinder section.
+
+## 7.10. The Intersection of Cone with Cylinder
+
+Let’s construct intersection of the cone with cylinder (Fig. 7.14). We show projections of points 1 and 2 – points of intersection of top and low element of cylinder with left element of the cone.
+![[Pasted image 20261206183522.png]]
+To determine additional points, we use a method of the auxiliary planes. We draw the auxiliary horizontal planes $β_1$, $β_2$, $β_3$ and $β_4$. The plane $β_1$ intersects a cone on the circles with radius $R_1$, and the cylinder on a rectangle element of the cone on a profile projection we designate with points 3''' and 4'''.Horizontal projections of these points are 3' and 4' on circle with $R_1$ radius. From these points we draw vertical straight and find frontal projections – points 3'' and 4''.
+Similarly we construct projections of points 5, 6, 7, 8, 9 and 10. Having connected these points, we receive projections of section of cylinders. Then on a horizontal projection we show visible and invisible parts of section.

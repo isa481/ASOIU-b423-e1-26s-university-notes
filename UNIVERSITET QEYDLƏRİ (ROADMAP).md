@@ -1,4 +1,3 @@
-# [[MAİN|BACK]] 
 
 #roadmaps
 ## [[Xətti cəbr və Analitik həndəsə (roadmap)]]
