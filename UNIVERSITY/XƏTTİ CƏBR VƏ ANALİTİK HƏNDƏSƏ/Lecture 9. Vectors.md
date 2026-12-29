@@ -4,7 +4,7 @@
 ## Paragraph 9.1 Vectors
 The directed line segment drawn from the point P (**called its initial point**) to the point Q(**called terminal point**) where P and Q are distinct points. Vectors are denoted by $\overrightarrow{PQ}$ or $\overrightarrow{\delta}$ .
 ![[Lecture 10. Vectors 2026-11-22 16.03.41.excalidraw]]
-The magnitude of the vector is a length of this vector.Zero vector just a point and denoted by $\overrightarrow{0}$Magnitude of zero vector is zero.Two vectors are equal if **they have same magnitude and same direcion**.
+The magnitude of the vector is a length of this vector.Zero vector just a point and denoted by $\overrightarrow{0}$ .Magnitude of zero vector is zero.Two vectors are equal if **they have same magnitude and same direcion**.
 
 ## Paragraph 9.2 Vector arithmetic
 The scalar is a quantity and equal to any real number.
@@ -83,6 +83,6 @@ $$
 \overrightarrow{v}*\overrightarrow{w}=|\overrightarrow{v}|*|\overrightarrow{w}|cos\phi \\
 |\overrightarrow{v}|*|\overrightarrow{w}|cos\phi = x_{1}x_{2}+y_{1}y_{2}+z_{1}z_{2}\\
 \overrightarrow{v}\overrightarrow{w} = x_{1}x_{2}+y_{1}y_{2}+z_{1}z_{2}---> if\quad\phi=90\\\\
-cos\phi=\frac{x_1x_2+y_1y_2+z_1z_2}{\sqrt{x_1^2+y_1^2+z_1^2}+\sqrt{x_2^2+y_2^2+z_2^2}}
+cos\phi=\frac{x_1x_2+y_1y_2+z_1z_2}{\sqrt{x_1^2+y_1^2+z_1^2}*\sqrt{x_2^2+y_2^2+z_2^2}}
 
 $$

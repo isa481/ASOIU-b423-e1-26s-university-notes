@@ -9,7 +9,7 @@ If addition and multiplication of any from this set R satisfy conditions:
 3) There is $a$ number $0$ , such that $x+0=x$ 
 4) There is a $a$ number 1, such that $x*1=x$ 
 5) There is a number y, such that $x+y=0$ where $y=-x$ 
-6) $\lambda*(\mu+y)=(\lambda*\mu)*y$ 
+6) $\lambda*(\mu*y)=(\lambda*\mu)*y$ 
 7) $\lambda*(x+y)=\lambda*x+\lambda*y$ 
 8) $(\lambda+\mu)*x=\lambda*x+\mu*x$
 

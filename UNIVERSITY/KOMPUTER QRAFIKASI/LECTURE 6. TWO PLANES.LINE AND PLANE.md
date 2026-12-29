@@ -1,4 +1,4 @@
-# [[Komputer qrafikası (roadmap)|BACK]]
+ # [[Komputer qrafikası (roadmap)|BACK]]
 #comp_graphics 
 
 ## 6.1. Relative Positions of Two Planes

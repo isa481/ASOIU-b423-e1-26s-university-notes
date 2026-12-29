@@ -20,17 +20,20 @@
             }
           },
           {
-            "id": "cc48c68dc20a655a",
+            "id": "ac6ad8f7f6e982b3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 7. SOLIDS.md",
+                "file": "Sahibkarliq.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "LECTURE 7. SOLIDS"
+              "title": "Sahibkarliq"
             }
           }
         ],
@@ -46,7 +49,7 @@
       {
         "id": "3e85aebfaeae41d4",
         "type": "tabs",
-        "dimension": 71.08433734939759,
+        "dimension": 73.75328083989501,
         "children": [
           {
             "id": "ef255c807e4517a4",
@@ -87,14 +90,14 @@
             }
           },
           {
-            "id": "96bfda955224e8a6",
+            "id": "f0446ce2e598c6ec",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "com.maxymillion.zen",
               "state": {},
               "pinned": true,
-              "icon": "eye-off",
+              "icon": "eye",
               "title": "Zen"
             }
           }
@@ -103,7 +106,7 @@
       {
         "id": "c6d88d8ad2f8590f",
         "type": "tabs",
-        "dimension": 28.915662650602407,
+        "dimension": 26.246719160104984,
         "children": [
           {
             "id": "e6b26b2ae356b0c7",
@@ -119,7 +122,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.5339241027832
+    "width": 375.1911392211914,
+    "collapsed": true
   },
   "right": {
     "id": "0ed7b53aec261297",
@@ -373,44 +377,44 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "cc48c68dc20a655a",
+  "active": "ac6ad8f7f6e982b3",
   "lastOpenFiles": [
-    "Pasted image 20261206183522.png",
-    "Pasted image 20261206182521.png",
-    "Pasted image 20261206182039.png",
-    "UNIVERSITY/KOMPUTER QRAFIKASI/Komputer qrafikası (roadmap).md",
+    "Sahibkarliq.md",
     "UNIVERSITET QEYDLƏRİ (ROADMAP).md",
-    "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 6. TWO PLANES.LINE AND PLANE.md",
-    "Pictures/Pasted image 20261206175459.png",
-    "Pictures/Pasted image 20261206174959.png",
+    "Entreperneurship and Introduction to Buisness (FINAL EXAM PREPERATION).md",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11. Reading and writing files.md",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 13.md",
+    "Pictures/Learning C.md",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 12 .Introduction to OOP.classes and objects.md",
-    "Pictures/Pasted image 20261206164513.png",
-    "Pictures/Pasted image 20261206155054.png",
-    "Pictures/Pasted image 20261206142146.png",
-    "Pictures/Pasted image 20261206141329.png",
-    "Pictures/Pasted image 20261206134223.png",
-    "Pictures/Pasted image 20261206133932.png",
+    "Pictures/PART 2. C Fundamentals.md",
+    "Pictures/Untitled.md",
+    "Pictures/Pasted image 20261213174413.png",
+    "Pictures/Pasted image 20261213174045.png",
+    "Pictures/Pasted image 20261213174025.png",
+    "Pictures/Pasted image 20261213173135.png",
+    "Pictures/Pasted image 20261213155208.png",
+    "Pictures/Pasted image 20261213153536.png",
+    "Pictures/Pasted image 20261213143832.png",
+    "Pictures/Pasted image 20261213142547.png",
+    "Pictures/Pasted image 20261213140221.png",
+    "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/Proqramlaşdırmanın əsaslərı (roadmap).md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 7. Quadratic form.md",
+    "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 6. TWO PLANES.LINE AND PLANE.md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 5. PLANE.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 6. Linear space.md",
     "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Xətti cəbr və Analitik həndəsə (roadmap).md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 8. Coordinate system.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Lecture 9. Vectors.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 10. Vectors part 2.md",
+    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 3. Inverse of matrixes.md",
+    "UNIVERSITY/KOMPUTER QRAFIKASI/Komputer qrafikası (roadmap).md",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 7. SOLIDS.md",
+    "Pictures/Pasted image 20261206183522.png",
     "UNIVERSITY/KOMPUTER QRAFIKASI/LECTURE 4. STRAIGHT LINE.md",
     "UNIVERSITY/MULTIKULTIRALIZM/MULTIKULTURALIZM FINAL QUESTIONS..md",
     "Excalidraw/Lecture 10. Vectors 2026-11-22 17.33.15.excalidraw.md",
     "Excalidraw/Lecture 10. Vectors 2026-11-22 17.45.58.excalidraw.md",
     "Excalidraw/Lecture 10. Vectors 2026-11-22 17.22.42.excalidraw.md",
-    "Excalidraw/Lecture 10. Vectors 2026-11-22 16.03.41.excalidraw.md",
-    "Excalidraw/LECTURE 8. Coordinate system 2026-11-13 19.49.16.excalidraw.md",
-    "Excalidraw/LECTURE 8. Coordinate system 2026-11-14 16.22.44.excalidraw.md",
-    "Excalidraw/LECTURE 8. Coordinate system 2026-11-13 19.22.34.excalidraw.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏLECTURE 7---> Quadratic form.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 10. Vectors part 2.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/Lecture 9. Vectors.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 8. Coordinate system.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 7. Quadratic form.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 6. Linear space.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 5. System of linear equations.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 4.  Rank of Matrix.md",
-    "UNIVERSITY/XƏTTİ CƏBR VƏ ANALİTİK HƏNDƏSƏ/LECTURE 3. Inverse of matrixes.md",
     "UNIVERSITY/PROQRAMLAŞDIRMANIN ƏSASLARI/WEEK 11---> Reading and writing files.md~",
     "Paragraph 9.6 Cross product(vector product).md~",
     "Excalidraw",

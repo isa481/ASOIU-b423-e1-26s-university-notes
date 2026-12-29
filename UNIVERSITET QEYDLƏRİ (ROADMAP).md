@@ -5,3 +5,4 @@
 ## [[Komputer qrafikası (roadmap)]]
 ## [[Proqramlaşdırmanın əsaslərı (roadmap)]]
 ## [[Multikultiralizm (roadmap)]]
+# [[Sahibkarliq]]

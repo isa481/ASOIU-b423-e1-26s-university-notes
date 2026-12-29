@@ -88,3 +88,6 @@ $$
 
 
 
+>[!warning]-
+>Dot product ---> $\bullet$
+>Cross product ---> $\times$

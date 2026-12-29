@@ -51,6 +51,7 @@ $$
 ## Paragraph 9.3 Polar Coordinates
 The another two dimensional coordinate system is Polar coordinate system.
 in polar Coordinate system this coordinates are defined by distance from the origin                 $\rho$(radius) and angle between the this radius and x-axis 
+
 ![[LECTURE 8. Coordinate system 2026-11-14 16.22.44.excalidraw]]
 **Conversion Formulas**
 1. From Cartesian coordinant to Polar coordinant :
